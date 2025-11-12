@@ -1,0 +1,5 @@
+{
+  "name": "Social Media Competitor Analysis",
+  "description": "An application to analyze social media profiles and generate competitor research reports using Google Gemini.",
+  "requestFramePermissions": []
+}
